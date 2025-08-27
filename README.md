@@ -1,4 +1,4 @@
-# 📊 Digitalização e Crescimento Econômico - Análise de Dados
+# 📊 Digitalização e Crescimento Econômico 
 
 ## 📋 Visão Geral
 Este projeto analisa a relação entre indicadores de digitalização e crescimento econômico em **12 países entre 2010 e 2023**, utilizando dados do **Banco Mundial**.  
